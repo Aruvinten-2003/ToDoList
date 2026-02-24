@@ -1,0 +1,19 @@
+<resources>
+    <string name="button_add_task">ADD</string>
+    <string name="fab_add_task">Add Task</string>
+    <string name="app_name">ToDoListApp</string>
+    <string name="add_task">ADD</string>
+    <string name="new_task">New Task</string>
+    <string name="edit_task">Edit Task</string>
+    <string name="save_task">Save</string>
+    <string name="title_hint">Title</string>
+    <string name="description_hint">Description</string>
+    <string name="hint_title">Enter Title</string>
+    <string name="hint_description">Enter Description</string>
+    <string name="hint_category">Enter Category</string>
+    <string name="btn_update">Update Task</string>
+    <string name="category_hint">Category</string>
+    <string name="status_text">Status: %1$s</string>
+    <string name="sample_status">Status: Pending</string>
+
+</resources>

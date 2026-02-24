@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:padding="8dp"
+    android:fitsSystemWindows="true">
+
+    <!-- ListView for displaying tasks -->
+    <ListView
+        android:id="@+id/taskListView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="@android:color/darker_gray"
+        android:dividerHeight="1dp"
+        android:paddingBottom="88dp"
+        android:clipToPadding="false" />
+
+    <!-- Bottom rectangular "ADD" button -->
+    <Button
+        android:id="@+id/btnAddBottom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/button_add_task"
+        android:layout_centerHorizontal="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#CCCCCC"
+        android:textColor="@android:color/black" />
+
+    <!-- Floating Action Button (above the bottom button) -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/btnAdd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_above="@id/btnAddBottom"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="24dp"
+        android:contentDescription="@string/fab_add_task"
+        app:srcCompat="@android:drawable/ic_dialog_email"
+        app:tint="@android:color/white"
+        android:backgroundTint="@android:color/holo_red_light" />
+
+</RelativeLayout>
